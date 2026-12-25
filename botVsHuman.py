@@ -112,7 +112,7 @@ def figure3(df):
     #horizontal lines at the average before and after jump in percentages
     plt3.hlines(before.mean(), df["Date"].min(), jumpStart, color=GREEN, linewidth=2.5,
                 label=f"Mean before: {before.mean():.1f}%")
-    plt3.hlines(after.mean(), df["Date"].max(), jumpStart, color="black", linestyles="--", linewidth=2.5,
+    plt3.hlines(after.mean(), df["Date"].max(), jumpEnd, color="black", linestyles="--", linewidth=2.5,
                 label=f"Mean after: {after.mean():.1f}%")   
     
     #best-fit line, made thinner to stand out more
